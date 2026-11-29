@@ -139,7 +139,7 @@ class ApiClient {
 
   Future<Skills> createSkills(Skills skills, {required String token}) async {
     final response = await _client.post(
-      _uri('/api/v1/Experience/'),
+      _uri('/api/v1/skills/'),
       headers: {
         'Accept': 'application/json',
         'Content-Type': 'application/json; charset=UTF-8',
