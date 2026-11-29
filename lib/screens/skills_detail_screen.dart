@@ -41,10 +41,7 @@ class SkillsDetailScreen extends StatelessWidget {
             const SizedBox(height: 6.0),
             Text(
               skills.description,
-              style: const TextStyle(
-                fontSize: 16.0,
-                height: 1.5,
-              ),
+              style: const TextStyle(fontSize: 16.0, height: 1.5),
             ),
             const SizedBox(height: 20.0),
           ],

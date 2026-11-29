@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:myportofolio_mobile/widgets/left_drawer.dart';
+
 // TODO: Impor drawer yang sudah dibuat sebelumnya
 
 class SkillsFormPage extends StatefulWidget {
@@ -16,19 +17,12 @@ class _SkillsFormPageState extends State<SkillsFormPage> {
   String _description = "";
   String _category = "Soft-Skill"; // default
 
-  final List<String> _categories = [
-    'Soft-Skill',
-    'Hard-Skill',
-  ];
+  final List<String> _categories = ['Soft-Skill', 'Hard-Skill'];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Center(
-          child: Text(
-            'Add Skills Form',
-          ),
-        ),
+        title: const Center(child: Text('Add Skills Form')),
         backgroundColor: Colors.indigo,
         foregroundColor: Colors.white,
       ),
@@ -41,7 +35,7 @@ class _SkillsFormPageState extends State<SkillsFormPage> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               // === Skills Name ===
-              Padding(  
+              Padding(
                 padding: const EdgeInsets.all(8.0),
                 child: TextFormField(
                   decoration: InputDecoration(
@@ -64,7 +58,7 @@ class _SkillsFormPageState extends State<SkillsFormPage> {
                   },
                 ),
               ),
-                // === Description ===
+              // === Description ===
               Padding(
                 padding: const EdgeInsets.all(8.0),
                 child: TextFormField(
@@ -102,10 +96,12 @@ class _SkillsFormPageState extends State<SkillsFormPage> {
                   ),
                   initialValue: _category,
                   items: _categories
-                      .map((category) => DropdownMenuItem(
-                            value: category,
-                            child: Text(category),
-                          ))
+                      .map(
+                        (category) => DropdownMenuItem(
+                          value: category,
+                          child: Text(category),
+                        ),
+                      )
                       .toList(),
                   onChanged: (String? newValue) {
                     setState(() {
@@ -122,8 +118,7 @@ class _SkillsFormPageState extends State<SkillsFormPage> {
                   padding: const EdgeInsets.all(8.0),
                   child: ElevatedButton(
                     style: ButtonStyle(
-                      backgroundColor:
-                          WidgetStateProperty.all(Colors.indigo),
+                      backgroundColor: WidgetStateProperty.all(Colors.indigo),
                     ),
                     onPressed: () {
                       if (_formKey.currentState!.validate()) {
@@ -131,7 +126,9 @@ class _SkillsFormPageState extends State<SkillsFormPage> {
                           context: context,
                           builder: (context) {
                             return AlertDialog(
-                              title: const Text('Keterampilan berhasil ditambahkan!'),
+                              title: const Text(
+                                'Keterampilan berhasil ditambahkan!',
+                              ),
                               content: SingleChildScrollView(
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,

@@ -137,10 +137,7 @@ class ApiClient {
         .toList();
   }
 
-  Future<Skills> createSkills(
-    Skills skills, {
-    required String token,
-  }) async {
+  Future<Skills> createSkills(Skills skills, {required String token}) async {
     final response = await _client.post(
       _uri('/api/v1/Experience/'),
       headers: {
@@ -163,10 +160,7 @@ class ApiClient {
         'Accept': 'application/json',
         'Content-Type': 'application/json; charset=UTF-8',
       },
-      body: jsonEncode({
-        'username': username,
-        'password': password,
-      }),
+      body: jsonEncode({'username': username, 'password': password}),
     );
     _ensureSuccess(response);
 
@@ -177,10 +171,7 @@ class ApiClient {
   Future<void> logout({required String token}) async {
     final response = await _client.post(
       _uri('/api/v1/auth/logout/'),
-      headers: {
-        'Accept': 'application/json',
-        'Authorization': 'Token $token',
-      },
+      headers: {'Accept': 'application/json', 'Authorization': 'Token $token'},
     );
     _ensureSuccess(response);
   }

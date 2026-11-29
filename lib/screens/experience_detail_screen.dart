@@ -48,8 +48,11 @@ class ExperienceDetailScreen extends StatelessWidget {
                       child: const Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          Icon(Icons.broken_image_outlined,
-                              size: 40, color: Colors.grey),
+                          Icon(
+                            Icons.broken_image_outlined,
+                            size: 40,
+                            color: Colors.grey,
+                          ),
                           SizedBox(height: 8),
                           Text(
                             'Gagal memuat gambar proyek',
@@ -86,10 +89,7 @@ class ExperienceDetailScreen extends StatelessWidget {
             const SizedBox(height: 6.0),
             Text(
               experience.description,
-              style: const TextStyle(
-                fontSize: 16.0,
-                height: 1.5,
-              ),
+              style: const TextStyle(fontSize: 16.0, height: 1.5),
             ),
             const SizedBox(height: 20.0),
           ],

@@ -23,36 +23,28 @@ class ItemCard extends StatelessWidget {
           if (item.name == "Tambah Proyek") {
             Navigator.push(
               context,
-              MaterialPageRoute(
-                builder: (context) => const ProjectFormPage(),
-              ),
+              MaterialPageRoute(builder: (context) => const ProjectFormPage()),
             );
-          }
-          else if (item.name == "Tambah Experience") {
+          } else if (item.name == "Tambah Experience") {
             Navigator.push(
               context,
               MaterialPageRoute(
                 builder: (context) => const ExperienceFormPage(),
               ),
             );
-          }
-          else if (item.name == "Tambah Education") {
+          } else if (item.name == "Tambah Education") {
             Navigator.push(
               context,
               MaterialPageRoute(
                 builder: (context) => const EducationFormPage(),
               ),
             );
-          }
-          else if (item.name == "Tambah Skills") {
+          } else if (item.name == "Tambah Skills") {
             Navigator.push(
               context,
-              MaterialPageRoute(
-                builder: (context) => const SkillsFormPage(),
-              ),
+              MaterialPageRoute(builder: (context) => const SkillsFormPage()),
             );
-          }
-          else {
+          } else {
             // Memunculkan SnackBar ketika diklik
             ScaffoldMessenger.of(context)
               ..hideCurrentSnackBar()
@@ -69,11 +61,7 @@ class ItemCard extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(
-                  item.icon,
-                  color: Colors.white,
-                  size: 30.0,
-                ),
+                Icon(item.icon, color: Colors.white, size: 30.0),
                 const Padding(padding: EdgeInsets.all(3)),
                 Text(
                   item.name,

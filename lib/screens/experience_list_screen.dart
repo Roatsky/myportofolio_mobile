@@ -72,9 +72,7 @@ class _ExperienceListScreenState extends State<ExperienceListScreen> {
                 physics: const AlwaysScrollableScrollPhysics(),
                 child: SizedBox(
                   height: MediaQuery.of(context).size.height * 0.7,
-                  child: const Center(
-                    child: Text('No experiences found.'),
-                  ),
+                  child: const Center(child: Text('No experiences found.')),
                 ),
               ),
             );

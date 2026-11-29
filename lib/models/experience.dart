@@ -12,7 +12,8 @@ class Experience {
     this.id,
   });
 
-  factory Experience.fromJson(Map<String, dynamic> json) => _$ExperienceFromJson(json);
+  factory Experience.fromJson(Map<String, dynamic> json) =>
+      _$ExperienceFromJson(json);
 
   @JsonKey(includeToJson: false)
   final String? id;

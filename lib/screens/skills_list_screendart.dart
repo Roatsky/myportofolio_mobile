@@ -72,9 +72,7 @@ class _SkillsListScreenState extends State<SkillsListScreen> {
                 physics: const AlwaysScrollableScrollPhysics(),
                 child: SizedBox(
                   height: MediaQuery.of(context).size.height * 0.7,
-                  child: const Center(
-                    child: Text('No skills found.'),
-                  ),
+                  child: const Center(child: Text('No skills found.')),
                 ),
               ),
             );

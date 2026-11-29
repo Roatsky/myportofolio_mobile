@@ -72,9 +72,7 @@ class _EducationListScreenState extends State<EducationListScreen> {
                 physics: const AlwaysScrollableScrollPhysics(),
                 child: SizedBox(
                   height: MediaQuery.of(context).size.height * 0.7,
-                  child: const Center(
-                    child: Text('No educations found.'),
-                  ),
+                  child: const Center(child: Text('No educations found.')),
                 ),
               ),
             );
