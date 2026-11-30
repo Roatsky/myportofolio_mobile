@@ -55,7 +55,10 @@ class _ExperienceFormPageState extends State<ExperienceFormPage> {
         thumbnail: _thumbnailLink.trim(),
       );
 
-      await context.read<ApiClient>().createExperience(experience, token: token);
+      await context.read<ApiClient>().createExperience(
+        experience,
+        token: token,
+      );
       if (!mounted) return;
 
       ScaffoldMessenger.of(context)
@@ -82,7 +85,9 @@ class _ExperienceFormPageState extends State<ExperienceFormPage> {
           ..hideCurrentSnackBar()
           ..showSnackBar(
             SnackBar(
-              content: Text('Gagal menambahkan pengalaman (HTTP ${e.statusCode})'),
+              content: Text(
+                'Gagal menambahkan pengalaman (HTTP ${e.statusCode})',
+              ),
             ),
           );
       }

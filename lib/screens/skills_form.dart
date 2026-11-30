@@ -6,7 +6,6 @@ import 'package:myportofolio_mobile/widgets/auth_guard.dart';
 import 'package:myportofolio_mobile/widgets/left_drawer.dart';
 import 'package:provider/provider.dart';
 
-
 // TODO: Impor drawer yang sudah dibuat sebelumnya
 
 class SkillsFormPage extends StatefulWidget {
@@ -23,7 +22,7 @@ class _SkillsFormPageState extends State<SkillsFormPage> {
   String _description = "";
   String _category = "Soft-Skill"; // default
   final List<String> _categories = ['Soft-Skill', 'Hard-Skill'];
-  
+
   bool _isSubmitting = false;
 
   Future<void> _submit() async {
@@ -73,7 +72,9 @@ class _SkillsFormPageState extends State<SkillsFormPage> {
           ..hideCurrentSnackBar()
           ..showSnackBar(
             SnackBar(
-              content: Text('Gagal menambahkan keterampilan (HTTP ${e.statusCode})'),
+              content: Text(
+                'Gagal menambahkan keterampilan (HTTP ${e.statusCode})',
+              ),
             ),
           );
       }

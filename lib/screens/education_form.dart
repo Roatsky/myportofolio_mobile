@@ -28,7 +28,7 @@ class _EducationFormPageState extends State<EducationFormPage> {
     'Tertiary',
     'Non-Formal',
   ];
-  
+
   bool _isSubmitting = false;
 
   Future<void> _submit() async {
@@ -78,7 +78,9 @@ class _EducationFormPageState extends State<EducationFormPage> {
           ..hideCurrentSnackBar()
           ..showSnackBar(
             SnackBar(
-              content: Text('Gagal menambahkan pendidikan (HTTP ${e.statusCode})'),
+              content: Text(
+                'Gagal menambahkan pendidikan (HTTP ${e.statusCode})',
+              ),
             ),
           );
       }

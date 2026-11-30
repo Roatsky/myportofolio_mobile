@@ -5,7 +5,12 @@ part 'education.g.dart';
 /// Portfolio project synchronized with the Django REST Framework API.
 @JsonSerializable(fieldRename: FieldRename.snake)
 class Education {
-  const Education({required this.title, this.thumbnail = '',this.category = 'Primary', this.id});
+  const Education({
+    required this.title,
+    this.thumbnail = '',
+    this.category = 'Primary',
+    this.id,
+  });
 
   factory Education.fromJson(Map<String, dynamic> json) =>
       _$EducationFromJson(json);

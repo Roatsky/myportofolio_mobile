@@ -5,7 +5,12 @@ part 'skills.g.dart';
 /// Portfolio project synchronized with the Django REST Framework API.
 @JsonSerializable(fieldRename: FieldRename.snake)
 class Skills {
-  const Skills({required this.title, required this.description, this.id, this.category = 'Soft-Skill'});
+  const Skills({
+    required this.title,
+    required this.description,
+    this.id,
+    this.category = 'Soft-Skill',
+  });
 
   factory Skills.fromJson(Map<String, dynamic> json) => _$SkillsFromJson(json);
 
