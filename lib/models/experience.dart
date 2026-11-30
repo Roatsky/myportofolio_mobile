@@ -8,7 +8,8 @@ class Experience {
   const Experience({
     required this.title,
     required this.description,
-    this.experienceImageUrl = '',
+    this.category = 'Full-Time',
+    this.thumbnail = '',
     this.id,
   });
 
@@ -19,8 +20,10 @@ class Experience {
   final String? id;
   final String title;
   final String description;
+  @JsonKey(defaultValue: 'Full-Time')
+  final String category;
   @JsonKey(defaultValue: '')
-  final String experienceImageUrl;
+  final String thumbnail;
 
   Map<String, dynamic> toJson() => _$ExperienceToJson(this);
 }

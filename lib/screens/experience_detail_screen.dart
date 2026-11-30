@@ -8,7 +8,7 @@ class ExperienceDetailScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final hasImage = experience.experienceImageUrl.trim().isNotEmpty;
+    final hasImage = experience.thumbnail.trim().isNotEmpty;
 
     return Scaffold(
       appBar: AppBar(
@@ -26,7 +26,7 @@ class ExperienceDetailScreen extends StatelessWidget {
               ClipRRect(
                 borderRadius: BorderRadius.circular(12.0),
                 child: Image.network(
-                  experience.experienceImageUrl.trim(),
+                  experience.thumbnail.trim(),
                   width: double.infinity,
                   height: 220,
                   fit: BoxFit.cover,

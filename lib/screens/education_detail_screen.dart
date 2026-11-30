@@ -8,7 +8,7 @@ class EducationDetailScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final hasImage = education.educationImageUrl.trim().isNotEmpty;
+    final hasImage = education.thumbnail.trim().isNotEmpty;
 
     return Scaffold(
       appBar: AppBar(
@@ -26,7 +26,7 @@ class EducationDetailScreen extends StatelessWidget {
               ClipRRect(
                 borderRadius: BorderRadius.circular(12.0),
                 child: Image.network(
-                  education.educationImageUrl.trim(),
+                  education.thumbnail.trim(),
                   width: double.infinity,
                   height: 220,
                   fit: BoxFit.cover,
